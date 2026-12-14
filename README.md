@@ -16,4 +16,4 @@ python3 main.py
 Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default output directory: `/output`).
 
-Bounty: https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9
+Bounty: [make.fun competition](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
